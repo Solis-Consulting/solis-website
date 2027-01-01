@@ -64,11 +64,10 @@ img, video { max-width: 100%; display: block; }
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 .logo img {
-  width: 64px;
-  height: 46px;
+  width: 48px;
+  height: 48px;
   object-fit: contain;
   background: transparent;
-  filter: grayscale(1) brightness(1.18) contrast(1.08);
 }
 .nav-links { display: flex; align-items: center; gap: 4px; }
 .nav-links a {
@@ -118,12 +117,11 @@ img, video { max-width: 100%; display: block; }
     0 0 42px rgba(0, 0, 0, 0.45);
 }
 .hero-mark {
-  width: 260px;
-  height: 188px;
+  width: 220px;
+  height: 220px;
   margin: 0 auto 18px;
   object-fit: contain;
   background: transparent;
-  filter: grayscale(1) brightness(1.18) contrast(1.08);
 }
 .hero-category {
   margin: 0 0 16px;
@@ -361,7 +359,7 @@ button[type="submit"] {
   .team-row, .team-row.is-two, .work-card, .contact-grid, .split, .logo-grid { grid-template-columns: 1fr 1fr; }
   .contractors { padding-left: 20px; padding-right: 20px; }
   .site-nav, .section, .page-hero, .site-footer { padding-left: 20px; padding-right: 20px; }
-  .hero-mark { width: 160px; height: 116px; }
+  .hero-mark { width: 140px; height: 140px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
