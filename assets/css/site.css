@@ -217,6 +217,13 @@ h2 {
   text-shadow: none;
 }
 .work-card > * { min-width: 0; }
+.work-card > div:first-child { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.work-mark {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  background: transparent;
+}
 .work-card h3 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.03em; }
 .work-card p { margin: 0; color: #3d474f; }
 .work-card p + p { margin-top: 14px; }
